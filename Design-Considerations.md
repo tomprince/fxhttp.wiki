@@ -3,3 +3,5 @@
 - The result type should encapsulate HTTP codes, response headers, and all of that
 - It should support unicode URLs (IRIs). (urlobject has a .from_iri method, which should be very useful)
 - maybe the json return value should be a pyrsistent.pmap / pyrsistent.pvector, which would allow us to memoize the return value.
+- It should probably be possible to get the content body with a separate Effect than the main response, so you don't have to wait for the response body to start processing it.
+- streaming, omg, wtf. I really don't want to have to implement [http://hackage.haskell.org/package/pipes](Haskell Pipes) in Python.
