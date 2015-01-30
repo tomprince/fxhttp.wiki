@@ -1,0 +1,5 @@
+- It should provide an API that is reasonably performable by treq and requests
+- It should make getting JSON responses easy, as well as plaintext responses
+- The result type should encapsulate HTTP codes, response headers, and all of that
+- It should support unicode URLs (IRIs). (urlobject has a .from_iri method, which should be very useful)
+- maybe the json return value should be a pyrsistent.pmap / pyrsistent.pvector, which would allow us to memoize the return value.
